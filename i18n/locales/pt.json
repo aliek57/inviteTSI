@@ -48,10 +48,10 @@
       }
     },
     "mailto": {
-      "acceptSubject": "Convite Colação 2026.2 (TSI) — Aceite ({{role}})",
-      "acceptBody": "Olá,\n\nConfirmo que aceito o convite para ser {{role}} da turma de Sistemas para Internet (Colação de Grau 2026.2 - UTFPR).\n\nAtenciosamente,\n{{name}}",
-      "declineSubject": "Convite Colação 2026.2 (TSI) — Resposta ({{role}})",
-      "declineBody": "Olá,\n\nAgradeço pelo convite para ser {{role}} da turma de Sistemas para Internet (Colação de Grau 2026.2 - UTFPR), mas infelizmente não poderei aceitar nesta ocasião.\n\nAtenciosamente,\n{{name}}"
+      "acceptSubject": "Resposta do Convite Colação 2026.2",
+      "acceptBody": "Olá,\n\nConfirmo que aceito o convite para ser {{role}} da turma de Sistemas para Internet.\n\nAtenciosamente,\n{{name}}",
+      "declineSubject": "Resposta do Convite Colação 2026.2",
+      "declineBody": "Olá,\n\nAgradeço pelo convite para ser {{role}} da turma de Sistemas para Internet, mas infelizmente não poderei aceitar nesta ocasião.\n\nAtenciosamente,\n{{name}}"
     }
   }
 }
