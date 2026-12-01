@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Cinzel', Georgia, serif;
+    --font-card: 'Lora', Georgia, serif;
+    --font-ui: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-ui);
+    background-color: #0B0B0C;
+    color: #F6F4EF;
+    overflow-x: hidden;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #FFCC00;
+    outline-offset: 3px;
+  }
+}
+
+.font-engraved {
+  font-family: var(--font-display);
+}
+
+.font-stationery {
+  font-family: var(--font-card);
+}
+
+.Toastify__toast {
+  background: #141416 !important;
+  color: #F6F4EF !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  border-left: 4px solid #FFCC00 !important;
+  border-radius: 0 !important;
+  font-family: var(--font-ui) !important;
+  font-size: 0.875rem !important;
+}
+
+.Toastify__progress-bar {
+  background: #FFCC00 !important;
+}

@@ -1,0 +1,58 @@
+{
+  "header": {
+    "logoAlt": "Logo da UTFPR",
+    "term": "Colação de Grau 2026.2",
+    "course": "Sis. para Internet"
+  },
+  "landing": {
+    "name": "Tecnólogo em Sistemas para Internet",
+    "headline": "Convite de Colação de Grau",
+    "subtitle": "Insira seu e-mail institucional para receber o cartão.",
+    "form": {
+      "label": "E-mail institucional",
+      "placeholder": "professor@utfpr.edu.br",
+      "submit": "Acessar convite"
+    },
+    "errors": {
+      "invalidFormat": "Digite um endereço de e-mail válido",
+      "invalidDomain": "Utilize um e-mail institucional com domínio @utfpr.edu.br"
+    }
+  },
+  "transition": {
+    "message": "Estamos organizando os últimos detalhes, aguarde um instante..."
+  },
+  "notFound": {
+    "name": "Tecnólogo em Sistemas para Internet",
+    "title": "Você também faz parte desta conquista.",
+    "description": "O endereço {{email}} não possui um convite individual de homenagem nesta edição, mas a turma de Tecnologia em Sistemas para Internet ficará honrada com a sua presença na solenidade de Colação de Grau.",
+    "fallbackDescription": "Não localizamos um convite individual de homenagem para este endereço, mas a turma de Tecnologia em Sistemas para Internet ficará honrada com a sua presença na solenidade de Colação de Grau.",
+    "ceremonyHeading": "Convite para a Solenidade",
+    "dateLabel": "Data",
+    "locationLabel": "Local",
+    "backAction": "Voltar ao início"
+  },
+  "invite": {
+    "hintEnvelope": "Arraste o lacre para a direita para abrir o envelope",
+    "exitButton": "Voltar ao início",
+    "acceptLabel": "SIM",
+    "declineLabel": "NÃO",
+    "dateLabel": "DATA",
+    "locationLabel": "LOCAL",
+    "cards": {
+      "nt": {
+        "greeting": "Olá, {{name}}.",
+        "body": "Nós, do curso de TSI, gostaríamos de convidá-lo para ser nosso Nome de Turma. Você aceita?"
+      },
+      "p": {
+        "greeting": "Olá, {{name}}.",
+        "body": "Nós, do curso de TSI, gostaríamos de convidá-la para ser nossa Paraninfa. Você aceita?"
+      }
+    },
+    "mailto": {
+      "acceptSubject": "Convite Colação 2026.2 (TSI) — Aceite ({{role}})",
+      "acceptBody": "Olá,\n\nConfirmo que aceito o convite para ser {{role}} da turma de Sistemas para Internet (Colação de Grau 2026.2 - UTFPR).\n\nAtenciosamente,\n{{name}}",
+      "declineSubject": "Convite Colação 2026.2 (TSI) — Resposta ({{role}})",
+      "declineBody": "Olá,\n\nAgradeço pelo convite para ser {{role}} da turma de Sistemas para Internet (Colação de Grau 2026.2 - UTFPR), mas infelizmente não poderei aceitar nesta ocasião.\n\nAtenciosamente,\n{{name}}"
+    }
+  }
+}
