@@ -1,5 +1,6 @@
 import React, { createContext, useCallback, useContext, useState } from 'react';
-import type { InvitationRecord, RegisteredEmail } from '../data/invitations';
+import type { InvitationRecord } from '../types/invitation';
+import type { RegisteredEmail } from '../data/invitations';
 import { invitations } from '../data/invitations';
 
 const STORAGE_KEY = 'utfpr_tsi_checked_invite_email';
